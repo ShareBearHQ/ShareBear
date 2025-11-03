@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "libs/network",
+    "libs/encryption",
+    "libs/core_protocol"
+]
+
+resolver = "2"
