@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+
+# Flutter
+build/
+.ios/
+.android/
+.pub-cache/
+.packages
+*.lock
+
+# Rust
+target/
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
